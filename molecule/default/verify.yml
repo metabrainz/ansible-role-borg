@@ -4,7 +4,7 @@
   gather_facts: false
   tasks:
     - name: Ensure Borg was downloaded to the correct path
-      stat:
+      ansible.builtin.stat:
         path: /opt/borg/releases/borg-1.2.3-linuxnew64
         get_attributes: false
         get_checksum: false
@@ -14,7 +14,7 @@
       failed_when: result.stat.isreg is not defined or not result.stat.isreg
 
     - name: Ensure Borg symlink is installed
-      stat:
+      ansible.builtin.stat:
         path: /usr/local/bin/borg
       register: result
       changed_when: false

@@ -11,8 +11,8 @@ borg_release_url: "https://github.com/borgbackup/borg/releases/download/{{ borg_
 
 borg_manage_user: true
 borg_user: borg
-#borg_user_groups:
-#borg_user_append:
-#borg_user_home:
-#borg_user_create_home:
-#borg_user_shell:
+# borg_user_groups:
+# borg_user_append:
+# borg_user_home:
+# borg_user_create_home:
+# borg_user_shell:
